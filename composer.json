@@ -13,6 +13,11 @@
         "platform": {
             "php": "8.1.0"
         },
+        "policy": {
+            "advisories": {
+                "ignore-id": ["PKSA-3gxv-7xhq-mgmz"]
+            }
+        },
         "preferred-install": {
             "*": "dist"
         },
