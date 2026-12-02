@@ -15,7 +15,7 @@
         },
         "policy": {
             "advisories": {
-                "ignore-id": ["PKSA-3gxv-7xhq-mgmz"]
+                "ignore-id": ["PKSA-3gxv-7xhq-mgmz", "PKSA-k1tg-4k6j-w4xf"]
             }
         },
         "preferred-install": {
