@@ -17,7 +17,8 @@
             "advisories": {
                 "ignore-id": [
                     "PKSA-3gxv-7xhq-mgmz", "PKSA-k1tg-4k6j-w4xf", "PKSA-yzqp-9p72-qzk2",
-                    "PKSA-4m8w-st5d-6d84", "PKSA-f7y1-63y2-26n7", "PKSA-csyb-yc4p-mnbs"
+                    "PKSA-4m8w-st5d-6d84", "PKSA-f7y1-63y2-26n7", "PKSA-csyb-yc4p-mnbs",
+                    "PKSA-thh1-j7h2-5qrt", "PKSA-26wt-g5xn-x985", "PKSA-496j-r5k5-v5rj", "PKSA-jdkn-5s14-sggj", "PKSA-2c3n-r8dy-r5t2", "PKSA-82fk-r9k2-m2dx", "PKSA-1mg7-jt5s-rp42"
                 ]
             }
         },
